@@ -1,0 +1,5 @@
+STOCK PORTFOLIO REPORT
+AAPL - Quantity: 2, Price: $180, Value: $360
+TSLA - Quantity: 5, Price: $250, Value: $1250
+
+Total Investment: $1610
